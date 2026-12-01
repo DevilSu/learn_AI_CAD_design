@@ -1,0 +1,23 @@
+{
+  "profile": "fdm_0p4_nozzle_default",
+  "nozzle_mm": 0.4,
+  "layer_height_mm": 0.2,
+  "min_wall_mm": 1.6,
+  "bed_size_mm": [220.0, 220.0, 220.0],
+  "clearances_mm": {
+    "press_fit_radial": 0.05,
+    "snug_fit_radial": 0.15,
+    "sliding_fit_radial": 0.20,
+    "loose_cutout_radial": 0.30,
+    "m2p5_through_hole_dia": 2.9,
+    "m3_through_hole_dia": 3.4,
+    "m2p5_heat_set_insert_dia": 3.6,
+    "m3_heat_set_insert_dia": 4.2
+  },
+  "max_overhang_deg": 45.0,
+  "filament_density_g_cm3": {
+    "PLA": 1.24,
+    "PETG": 1.27,
+    "ABS": 1.04
+  }
+}
